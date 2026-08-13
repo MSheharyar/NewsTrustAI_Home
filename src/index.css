@@ -1,0 +1,204 @@
+@import "tailwindcss";
+
+/* Self-hosted so the site renders identically with no internet (projector-safe) */
+@import "@fontsource/space-grotesk/400.css";
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/600.css";
+@import "@fontsource/space-grotesk/700.css";
+@import "@fontsource/dm-sans/400.css";
+@import "@fontsource/dm-sans/500.css";
+@import "@fontsource/dm-sans/700.css";
+
+/*
+  Design system: "Trust & Authority" (ui-ux-pro-max), reconciled with the
+  NewsTrust AI mobile app palette so the site and the demo read as one product.
+  App source of truth: frontend/newstrustai/lib/ — #1565C0 primary, #283593
+  indigo, #00695C teal, and the four verdict colours.
+*/
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand — lifted from the Flutter app */
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-300: #93c5fd;
+  --color-brand-400: #60a5fa;
+  --color-brand-500: #2563eb;
+  --color-brand-600: #1565c0; /* app primary */
+  --color-brand-700: #12539e;
+  --color-brand-800: #283593; /* app secondary indigo */
+  --color-brand-900: #1e3a5f; /* Trust & Authority navy */
+  --color-brand-950: #0f1f33;
+
+  --color-accent-500: #a16207; /* gold CTA accent */
+  --color-accent-400: #ca8a04;
+  --color-teal-600: #00695c; /* app teal */
+
+  /* Verdict colours — must match the app's result screen exactly */
+  --color-verdict-real: #2e7d32;
+  --color-verdict-fake: #c62828;
+  --color-verdict-mixed: #6a1b9a;
+  --color-verdict-unverified: #b45309;
+
+  --radius-4xl: 2rem;
+}
+
+/*
+  Theme tokens. Light is defined on bare :root so it is always the fallback;
+  dark is layered on top for both the media query and an explicit toggle.
+*/
+:root {
+  --bg: #f8fafc;
+  --bg-elevated: #ffffff;
+  --bg-sunken: #eef2f7;
+  --fg: #0f172a;
+  --fg-muted: #475569;
+  --fg-subtle: #64748b;
+  --border: #cbd5e1;
+  --border-subtle: #e2e8f0;
+  --ring: #1565c0;
+  --shadow-color: 215 25% 27%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1220;
+    --bg-elevated: #121b2c;
+    --bg-sunken: #070c16;
+    --fg: #e8eef7;
+    --fg-muted: #a3b2c7;
+    --fg-subtle: #7d8da3;
+    --border: #24334a;
+    --border-subtle: #1a2739;
+    --ring: #60a5fa;
+    --shadow-color: 220 60% 3%;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b1220;
+  --bg-elevated: #121b2c;
+  --bg-sunken: #070c16;
+  --fg: #e8eef7;
+  --fg-muted: #a3b2c7;
+  --fg-subtle: #7d8da3;
+  --border: #24334a;
+  --border-subtle: #1a2739;
+  --ring: #60a5fa;
+  --shadow-color: 220 60% 3%;
+}
+
+@layer base {
+  * {
+    border-color: var(--border-subtle);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    /* The page must never scroll sideways, at any breakpoint */
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Keyboard focus must always be visible (WCAG 2.4.7) */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background-color: color-mix(in oklab, var(--color-brand-600) 26%, transparent);
+  }
+
+  /* Urdu / Arabic script needs a taller line box and a font that has the glyphs */
+  [lang="ur"] {
+    font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Segoe UI",
+      system-ui, sans-serif;
+    line-height: 2.1;
+  }
+}
+
+@layer utilities {
+  .surface {
+    background-color: var(--bg-elevated);
+  }
+  .text-muted {
+    color: var(--fg-muted);
+  }
+  .text-subtle {
+    color: var(--fg-subtle);
+  }
+  .border-hair {
+    border-color: var(--border-subtle);
+  }
+
+  /* Wide content (tables, diagrams, code) scrolls inside its own box */
+  .scroll-x {
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  /* Marquee for the live-corpus ticker. Track holds two copies of the list, so
+     translating by -50% lands exactly on the start of the second copy. */
+  .ticker-track {
+    animation: ticker-scroll 60s linear infinite;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ticker-track {
+      animation: none;
+    }
+  }
+  @keyframes ticker-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  .grid-bg {
+    background-image:
+      linear-gradient(to right, color-mix(in oklab, var(--border) 42%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in oklab, var(--border) 42%, transparent) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse 78% 62% at 50% 0%, #000 55%, transparent 100%);
+  }
+}
+
+/* Honour the OS "reduce motion" setting — required by the delivery checklist */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

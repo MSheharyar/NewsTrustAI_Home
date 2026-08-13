@@ -1,0 +1,178 @@
+{
+ "cards": [
+  {
+   "title": "Twitch users outraged as Amazon uses their content to train AI in opt-out feature",
+   "source": "BBC News",
+   "domain": "bbc.com",
+   "category": "Technology",
+   "language": "en",
+   "publishedAt": "2026-08-13T05:39:02+00:00"
+  },
+  {
+   "title": "’جعلی خبروں سے بھی زیادہ بری جعلی انٹیلی جنس ہے‘: ایران کا امریکہ کو ’محتاط رہنے‘ کا مشورہ",
+   "source": "BBC Urdu",
+   "domain": "bbc.com/urdu",
+   "category": "Politics",
+   "language": "ur",
+   "publishedAt": "2026-08-13T14:33:42.886991+00:00"
+  },
+  {
+   "title": "پانی اور وقت (افریقی ادب سے انتخاب)",
+   "source": "ARY Urdu",
+   "domain": "urdu.arynews.tv",
+   "category": "General",
+   "language": "ur",
+   "publishedAt": "2026-08-13T10:36:11+00:00"
+  },
+  {
+   "title": "Person fined after using foghorn to wake sleeping polar bear",
+   "source": "BBC News",
+   "domain": "bbc.com",
+   "category": "General",
+   "language": "en",
+   "publishedAt": "2026-08-13T10:30:57+00:00"
+  },
+  {
+   "title": "China’s homegrown narrow-body jetliner completes second-ever international commercial flight",
+   "source": "Dawn",
+   "domain": "dawn.com",
+   "category": "World",
+   "language": "en",
+   "publishedAt": "2026-08-13T09:53:23+00:00"
+  },
+  {
+   "title": "Fastest-growing Ebola outbreak spreads to previously unaffected area",
+   "source": "Sky News",
+   "domain": "skynews.com",
+   "category": "Health",
+   "language": "en",
+   "publishedAt": "2026-08-13T09:31:00+00:00"
+  },
+  {
+   "title": "Corruption Cases Transferred Back to NAB Courts",
+   "source": "Daily Times",
+   "domain": "dailytimes.com.pk",
+   "category": "Politics",
+   "language": "en",
+   "publishedAt": "2026-08-13T10:15:13+00:00"
+  },
+  {
+   "title": "'Be very careful': FIFA VP warns those trying to oust Infantino",
+   "source": "Sky News",
+   "domain": "skynews.com",
+   "category": "Sports",
+   "language": "en",
+   "publishedAt": "2026-08-12T14:54:00+00:00"
+  },
+  {
+   "title": "Brad Pitt fights for survival in new trailer for David Ayer’s ‘Heart of the Beast’",
+   "source": "ARY News",
+   "domain": "arynews.tv",
+   "category": "Entertainment",
+   "language": "en",
+   "publishedAt": "2026-08-13T10:11:29+00:00"
+  }
+ ],
+ "ticker": [
+  {
+   "title": "پانی اور وقت (افریقی ادب سے انتخاب)",
+   "source": "ARY Urdu",
+   "domain": "urdu.arynews.tv",
+   "category": "General",
+   "language": "ur",
+   "publishedAt": "2026-08-13T10:36:11+00:00"
+  },
+  {
+   "title": "Person fined after using foghorn to wake sleeping polar bear",
+   "source": "BBC News",
+   "domain": "bbc.com",
+   "category": "General",
+   "language": "en",
+   "publishedAt": "2026-08-13T10:30:57+00:00"
+  },
+  {
+   "title": "Fastest-growing Ebola outbreak spreads to previously unaffected area",
+   "source": "Sky News",
+   "domain": "skynews.com",
+   "category": "Health",
+   "language": "en",
+   "publishedAt": "2026-08-13T09:31:00+00:00"
+  },
+  {
+   "title": "Princesses Beatrice & Eugenie caught in parents’ controversy storm",
+   "source": "ARY News",
+   "domain": "arynews.tv",
+   "category": "General",
+   "language": "en",
+   "publishedAt": "2026-08-13T10:30:04+00:00"
+  },
+  {
+   "title": "ایئرانڈیا: منشیات کی تصدیق ہونے کے بعد تمام پائلٹس کا ڈرگ ٹیسٹ",
+   "source": "ARY Urdu",
+   "domain": "urdu.arynews.tv",
+   "category": "General",
+   "language": "ur",
+   "publishedAt": "2026-08-13T10:22:40+00:00"
+  },
+  {
+   "title": "Who could potentially replace White House Press Secretary Karoline Leavitt?",
+   "source": "BBC News",
+   "domain": "bbc.com",
+   "category": "Politics",
+   "language": "en",
+   "publishedAt": "2026-08-13T09:56:19+00:00"
+  },
+  {
+   "title": "Corruption Cases Transferred Back to NAB Courts",
+   "source": "Daily Times",
+   "domain": "dailytimes.com.pk",
+   "category": "Politics",
+   "language": "en",
+   "publishedAt": "2026-08-13T10:15:13+00:00"
+  },
+  {
+   "title": "Karachi court acquits drug baroness Anmol ‘Pinky’ in 3 cases",
+   "source": "Dawn",
+   "domain": "dawn.com",
+   "category": "Sports",
+   "language": "en",
+   "publishedAt": "2026-08-13T09:25:24+00:00"
+  },
+  {
+   "title": "پاکستان ناروے کا تجارت، تعلیم، دفاع، بحری امور، آئی ٹی میں تعاون بڑھانے پر اتفاق",
+   "source": "Express News",
+   "domain": "express.pk",
+   "category": "Politics",
+   "language": "ur",
+   "publishedAt": "2026-08-13T04:42:25+00:00"
+  },
+  {
+   "title": "Mir Raza Ali’s smartwatch images surface, social media alerts revealed",
+   "source": "ARY News",
+   "domain": "arynews.tv",
+   "category": "General",
+   "language": "en",
+   "publishedAt": "2026-08-13T10:13:13+00:00"
+  }
+ ],
+ "sources": [
+  "ARY News",
+  "ARY Urdu",
+  "BBC News",
+  "BBC Urdu",
+  "Daily Times",
+  "Dawn",
+  "Express News",
+  "Sky News"
+ ],
+ "categories": [
+  "Business",
+  "Entertainment",
+  "General",
+  "Health",
+  "Politics",
+  "Sports",
+  "Technology",
+  "World"
+ ]
+}
